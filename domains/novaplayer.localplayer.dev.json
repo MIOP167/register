@@ -1,0 +1,13 @@
+{
+    "description": "NOVA PLAYER official website — a local Windows desktop video player",
+    "domain": "localplayer.dev",
+    "subdomain": "novaplayer",
+    "owner": {
+        "repo": "https://github.com/MIOP167/NOVA-Player",
+        "email": "370665714+MIOP167@users.noreply.github.com"
+    },
+    "record": {
+        "CNAME": "miop167.github.io"
+    },
+    "proxied": false
+}
